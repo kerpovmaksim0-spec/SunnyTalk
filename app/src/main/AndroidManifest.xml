@@ -1,10 +1,13 @@
 
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:allowBackup="true"
         android:label="SunnyTalk"
+        android:icon="@drawable/file_00000000d31c9210820d9d7237d7d0fc"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
         <activity
             android:name=".MainActivity"
             android:exported="true">
@@ -15,3 +18,4 @@
         </activity>
     </application>
 </manifest>
+
